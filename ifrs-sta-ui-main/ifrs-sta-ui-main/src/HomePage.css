@@ -1,0 +1,52 @@
+::-webkit-scrollbar {
+    width: 0px;
+}
+
+.homepage-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-left: 100px;
+    padding-right: 100px;
+    padding-bottom: 50px;
+}
+
+.homepage-content h2 {
+    font-family: Roboto;
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 28px;
+    text-align: center;
+    text-underline-position: from-font;
+    text-decoration-skip-ink: none;
+}
+
+.homepage-content h4 {
+    font-family: Roboto;
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 28px;
+    text-align: center;
+    text-underline-position: from-font;
+    text-decoration-skip-ink: none;
+}
+
+.homepage-content .header {
+    padding: 30px 0px 25px 0px;
+}
+
+.homepage-content .industries-container {
+    display: flex;
+    overflow-x: scroll;
+    background-color: #fff;
+    min-width: 600px;
+}
+
+.homepage-content .solutions-container {
+    display:flex;
+    overflow-x: scroll;
+    background-color: #fff;
+    margin: 0 auto;
+    margin-left: auto;
+    text-align: center;
+}

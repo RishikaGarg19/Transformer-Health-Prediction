@@ -1,0 +1,31 @@
+.container {
+  display: flex;
+  flex-direction: row;
+  background-color: #fff;
+}
+
+.info {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.info b {
+  font-family: Roboto;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 18.2px;
+  text-align: left;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+  margin: 0 10px;
+}
+
+.avatar {
+  width: 35px;
+  height: 35px;
+  gap: 0px;
+  opacity: 0px;
+  color: #5C26C2;
+  pointer-events: none;
+}

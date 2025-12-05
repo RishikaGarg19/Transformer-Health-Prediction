@@ -1,0 +1,27 @@
+.tileitem-content {
+    justify-content: start;
+    align-items: center;
+    background: #fff;
+    border: 1px solid #d9d9d9;
+    border-radius: 4px;
+    margin-right: 15px;
+}
+
+.tileitem-content .tile-img {
+    width: 360px;
+    height: 120px;
+    gap: 0px;
+    opacity: 0px;
+    pointer-events: none;
+}
+
+.tileitem-content .title {
+    font-family: Roboto;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+    text-align: left;
+    text-underline-position: from-font;
+    text-decoration-skip-ink: none;
+    color: #14142A;
+}

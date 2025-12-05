@@ -1,0 +1,212 @@
+.industryupload-content {
+    display: flex;
+    position: relative;
+    padding-bottom: 50px;
+    background-color: #F5F5F5;
+    min-height: 750px;
+    padding: 20px 20px 20px 70px;
+    margin: 20px 100px 100px 100px;
+    border:  8px solid #F5F5F5;
+    border-radius: 8px;
+    align-items: center;
+    justify-content: center;
+}
+
+.industryupload-content .robot-container {
+    position: absolute;
+    top: 35px;
+    left: 50px;
+    display: flex;
+    flex-direction: column;
+}
+
+.robot-img {
+    width: 60px;
+    height: 60px;
+}
+
+.robot-container b {
+    font-family: Inter;
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 24.2px;
+    text-align: left;
+    text-underline-position: from-font;
+    text-decoration-skip-ink: none;
+    padding-top: 5px;
+    padding-bottom: 20px;
+}
+
+.robot-container span {
+    font-family: Roboto;
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 23.44px;
+    text-align: left;
+    text-underline-position: from-font;
+    text-decoration-skip-ink: none;
+}
+
+.industryupload-content .upload-container {
+    display: flex;
+
+}
+
+.upload-container .tile {
+    display: flex;
+    width: 450px;
+    height: 400px;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    background-color: #FFFFFF;
+}
+
+.upload-container .spacer {
+    width: 60px;
+    border: none;
+}
+
+.fetch-img {
+    width: 70px;
+    height: 70px;
+}
+
+.drag-img {
+    width: 70px;
+    height: 70px;
+}
+
+.upload-container .tile .title {
+    font-family: Mulish;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 24px;
+    text-align: center;
+    text-underline-position: from-font;
+    text-decoration-skip-ink: none;
+    padding: 20px 0px 0px 0px;
+    color: #0F0F0F;
+}
+
+.upload-container .tile .browse {
+    display: inline-block;
+    padding:0;
+    min-height: 0;
+    min-width: 0;
+    color: #483EA8;
+    background-color: #FFFFFF;
+    text-decoration-style: solid;
+    text-decoration-line: underline;
+    padding-left: 3px;
+
+    font-family: Mulish;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 24px;
+    text-align: center;
+    text-underline-position: from-font;
+    text-decoration-skip-ink: none;
+}
+
+.upload-container .tile .content {
+    font-family: Mulish;
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 18px;
+    text-align: center;
+    text-underline-position: from-font;
+    text-decoration-skip-ink: none;
+    padding: 20px 0px 20px 0px;
+    color: #676767;
+}
+
+.upload-container .file-loader-main-box {
+    display: inline-block;
+    width: 100%;
+}
+
+.upload-container .file-loader-box {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    width: 100%;
+}
+
+.upload-container .upload-file-title {
+    font-family: Mulish;
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 17.57px;
+    text-align: left;
+    text-underline-position: from-font;
+    text-decoration-skip-ink: none;
+    color: #676767;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+.upload-container .upload-file-name {
+    font-family: Mulish;
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 18px;
+    text-align: left;
+    text-underline-position: from-font;
+    text-decoration-skip-ink: none;
+    color: #0F0F0F;
+    padding: 0px 0px 5px 10px;
+}
+
+.done-icon {
+    color: green;
+}
+
+.delete-icon {
+    color: red;
+    margin-left: auto;
+    padding-right: 5px;
+}
+
+.progress-box {
+    color: #483EA8;
+    width: 100%;
+    background-color: #a9a3e8;
+}
+.progress-bar {
+    max-height: 3px;
+}
+
+.upload-container .tile .submit {
+    width: 250px;
+    height: 35px;
+    border-radius: 5px;
+    gap: 12px;
+    opacity: 0px;
+    color: #FFFFFF;
+    border-style: solid;
+    background-color: #0F5FDC;
+    border-color: #0F5FDC;
+    margin: 30px 0px 20px 0px;
+    text-transform: none;
+}
+
+.dropdown-box {
+    display: block;
+    align-items: center;
+    padding-top: 10px;
+}
+
+.dropdown-box .dropdown {
+    max-height: 45px;
+    min-width: 250px;
+    padding-left: 30px;
+}
+
+.dropdown-box .dropdown img {
+    width: 15px;
+    height: 20px;
+    color: #224146;
+    padding: 0px 10px 0px 10px;
+
+}

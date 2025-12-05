@@ -1,0 +1,134 @@
+.login-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 500px;
+    background: linear-gradient(135deg, #6a11cb, #2575fc);
+    color: #fff;
+    padding-left: 100px;
+    padding-right: 100px;
+    margin-top: 20px;
+}
+
+.login-content .info {
+    max-width: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: left;
+}
+
+.login-content .info h1 {
+    margin: 0;
+    font-family: Roboto;
+    font-size: 56px;
+    font-weight: 600;
+    line-height: 61.6px;
+    text-align: left;
+    text-underline-position: from-font;
+    text-decoration-skip-ink: none;
+}
+
+.login-content .info p {
+    font-family: Roboto;
+    font-size: 20px;
+    font-weight: 500;
+    line-height: 28px;
+    text-align: left;
+    text-underline-position: from-font;
+    text-decoration-skip-ink: none;
+}
+
+.login-content .login {
+    background: #fff;
+    color: #000;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    max-width: 400px;
+}
+
+.login-content .login form {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.login-content .login .login-header {
+    font-family: HCLTech Roobert;
+    font-size: 20px;
+    font-weight: 300;
+    line-height: 30.24px;
+    text-align: left;
+    text-underline-position: from-font;
+    text-decoration-skip-ink: none;
+}
+
+.login-content .login input {
+    margin-bottom: 10px;
+    padding: 8px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    background-color: #EFF0F6;
+    color: #6E7191;
+    cursor: pointer;
+    font-family: Roboto;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24.4px;
+    text-align: center;
+    text-underline-position: from-font;
+    text-decoration-skip-ink: none;
+}
+
+.login-content .login .forgot {
+    text-align: right;
+    font-family: HCLTech Roobert;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 24.4px;
+    text-underline-position: from-font;
+    text-decoration-skip-ink: none;
+    color: #4B87E5;
+    padding-bottom: 25px;
+}
+
+.login-content .login button {
+    padding: 8px;
+    background-color: #0F5FDC;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-family: Roboto;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 25.2px;
+    text-align: center;
+    text-underline-position: from-font;
+    text-decoration-skip-ink: none;
+}
+
+.login-content .checkbox {
+    display: flex;
+    margin-top: 25px;
+    font-family: HCLTech Roobert;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24.4px;
+    text-align: left;
+    text-underline-position: from-font;
+    text-decoration-skip-ink: none;
+}
+
+.login-content .checkbox .box {
+    margin-top: -15px;
+}
+
+.login-content .checkbox label {
+    color: #14142B;
+    padding-left: 10px;
+}
+
+.login-content .checkbox a {
+    color: #2575fc;
+}

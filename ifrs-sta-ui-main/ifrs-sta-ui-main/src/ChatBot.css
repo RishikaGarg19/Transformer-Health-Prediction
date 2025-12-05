@@ -1,0 +1,24 @@
+.chatbot-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 15px 100px 50px 100px;
+}
+
+.robot-img {
+    padding-left: 10px;
+    width: 35px;
+    height: 35px;
+}
+
+.message {
+    white-space: pre-wrap;
+}
+
+.message-a {
+    text-align: end;
+}
+
+.contentBox {
+    max-height: 800px;
+}

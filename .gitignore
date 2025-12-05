@@ -1,0 +1,67 @@
+# Environment variables
+env/.env
+.env.local
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+.venv
+venv/
+ENV/
+# Don't ignore our env folder (contains application code)
+!env/
+# But ignore virtual environment inside env folder
+env/.venv/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Model artifacts
+*.pkl
+*.joblib
+*.h5
+*.hdf5
+
+# Data (large files)
+*.csv.gz
+*.parquet
+
+# CatBoost
+catboost_info/
+
+# Logs
+*.log
+
+# Claude Code
+.claude/

@@ -1,0 +1,67 @@
+.solutiontileitem-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    background: #F7F7FC;
+    border: 1px solid #d9d9d9;
+    border-radius: 4px;
+    margin-right: 15px;
+    padding: 10px;
+    min-width: 450px;
+    max-width: 450px;
+    min-height: 250px;
+    max-height: 250px;
+    height: fit-content;
+}
+
+.solutiontileitem-content .title {
+    align-self: start;
+}
+
+.solutiontileitem-content .title b {
+    font-family: Roboto;
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 24px;
+    text-align: left;
+    text-underline-position: from-font;
+    text-decoration-skip-ink: none;
+}
+
+.solutiontileitem-content .content {
+    display: flex;
+    flex-grow: 1;
+    padding: 30px 00px 30px 0px;
+}
+
+.solutiontileitem-content .content b {
+    align-self: self-start;
+    font-family: Roboto;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24.4px;
+    text-align: left;
+    text-underline-position: from-font;
+    text-decoration-skip-ink: none;
+}
+
+.solutiontileitem-content .submit {
+    align-self: start;
+}
+
+.solutiontileitem-content button {
+    font-family: Roboto;
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 25.2px;
+    text-align: center;
+    text-underline-position: from-font;
+    text-decoration-skip-ink: none;
+    color: #FCFCFC;
+    width: 110px;
+    height: 35px;
+    border-radius: 5px;
+    border-style: solid;
+    border-color: #0F5FDC;
+    background-color: #0F5FDC;
+}

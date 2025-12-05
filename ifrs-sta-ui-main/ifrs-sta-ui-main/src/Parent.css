@@ -1,0 +1,10 @@
+.divider {
+    padding-left: 100px;
+    padding-right: 100px;
+}
+
+.rounded {
+    border-radius: 20px;
+    border-top: 4px solid;
+    border-image: linear-gradient(to bottom,#bbb,#fff) 3 2 1 0;
+}
